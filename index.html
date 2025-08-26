@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gerador de Portfólio</h1>
+            <button id="toggleTheme">🌙 Modo Escuro</button>
+        </header>
+
+        <form id="portfolioForm">
+            <label for="name">Seu Nome:</label>
+            <input type="text" id="name" placeholder="Ex: João Silva" required>
+
+            <label for="bio">Breve Bio:</label>
+            <textarea id="bio" placeholder="Escreva algo sobre você..." required></textarea>
+
+            <label for="photo">Foto de Perfil:</label>
+            <input type="file" id="photo" accept="image/*">
+
+            <div id="projectsContainer">
+                <h3>Projetos</h3>
+                <div class="project-item">
+                    <input type="text" class="project-title" placeholder="Título do projeto">
+                    <input type="url" class="project-link" placeholder="URL do projeto">
+                </div>
+            </div>
+            <button type="button" id="addProject">+ Adicionar Projeto</button>
+
+            <button type="submit">Gerar Portfólio</button>
+        </form>
+
+        <section id="portfolioOutput"></section>
+        <div id="actions" style="display:none;">
+            <button id="downloadHTML">Baixar HTML</button>
+            <button id="downloadPDF">Baixar PDF</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

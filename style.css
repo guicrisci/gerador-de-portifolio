@@ -1,0 +1,119 @@
+:root {
+    --bg-color: #f0f4f8;
+    --container-bg: #fff;
+    --text-color: #333;
+    --accent-color: #007bff;
+    --card-bg: #eef5ff;
+}
+
+body.dark {
+    --bg-color: #1e1e1e;
+    --container-bg: #2c2c2c;
+    --text-color: #f5f5f5;
+    --accent-color: #66aaff;
+    --card-bg: #333a48;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    background: var(--container-bg);
+    padding: 25px 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 700px;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1, h2, h3 {
+    color: var(--text-color);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+
+button {
+    background: var(--accent-color);
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#portfolioOutput {
+    margin-top: 30px;
+    padding: 20px;
+    border-top: 2px solid #ddd;
+    background: var(--card-bg);
+    border-radius: 10px;
+}
+
+.profile-pic {
+    display: block;
+    margin: 0 auto 15px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent-color);
+}
+
+.project-card {
+    background: var(--card-bg);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
